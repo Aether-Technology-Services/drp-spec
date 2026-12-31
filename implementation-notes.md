@@ -3,13 +3,13 @@
 
 **Tag:** `0.1-draft` · **Date:** 2026-12-31 · **Status:** informative
 
-**Editor:** Badrinath Ramamoorthy (GitHub [@revali-2019](https://github.com/revali-2019)), Rbee Consulting LLC
+**Editor:** Badrinath Ramamoorthy (GitHub [@revali-2019](https://github.com/revali-2019)), Aether Technology Services
 
-© 2026 Rbee Consulting LLC. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [README.md](README.md) for the full notice.
+© 2026 Aether Technology Services. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [README.md](README.md) for the full notice.
 
 *This file is informative. Nothing in it is a requirement. Section numbers refer to [drp-0.1-core.md](drp-0.1-core.md) and [drp-0.1-extensions.md](drp-0.1-extensions.md).*
 
-The reference implementation of DRP is **MAMA Desk (Multi-Agent Moderation Assembly Desk)**. It is closed source; you do not need it to implement DRP. This file calls it "desk" from here on. These notes say where desk makes a choice that the specification leaves open, or where it does not yet follow a rule. They are here so that readers can see one working shape of the protocol, not to set a standard.
+The reference implementation of DRP is **MAMA Desk (Multi-Agent Moderation Assembly Desk)**. MAMA Desk is not open source at this time; it may be released later. You do not need it to implement DRP. This file calls it "desk" from here on. These notes say where desk makes a choice that the specification leaves open, or where it does not yet follow a rule. They are here so that readers can see one working shape of the protocol, not to set a standard.
 
 ## Where desk differs from the specification today
 

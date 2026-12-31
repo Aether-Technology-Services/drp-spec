@@ -3,7 +3,7 @@
 
 **Working Draft, 2026-12-31. Published for public comment. Not yet reviewed.**
 
-**Editor:** Badrinath Ramamoorthy (GitHub [@revali-2019](https://github.com/revali-2019)), Rbee Consulting LLC
+**Editor:** Badrinath Ramamoorthy (GitHub [@revali-2019](https://github.com/revali-2019)), Aether Technology Services
 
 ## Why DRP
 
@@ -40,7 +40,7 @@ Section numbers are shared across the files, so "Section 12.5" always means the 
 
 ## Reference implementation
 
-The reference implementation is **MAMA Desk (Multi-Agent Moderation Assembly Desk)**. It is closed source. **Implementing this specification does not require MAMA Desk.** Anyone may build a hub, runner or client from this text. For what the reference implementation does and does not do yet, see [implementation-notes.md](implementation-notes.md).
+The reference implementation is **MAMA Desk (Multi-Agent Moderation Assembly Desk)**. MAMA Desk is not open source at this time; it may be released later. **Implementing this specification does not require MAMA Desk.** Anyone may build a hub, runner or client from this text.
 
 ## Planned
 
@@ -53,7 +53,7 @@ Open an issue at https://github.com/Aether-Technology-Services/drp-spec (the rep
 
 ## Licence and notice
 
-© 2026 Rbee Consulting LLC.
+© 2026 Aether Technology Services.
 
 - **Specification text** (every `.md` file here): [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (SPDX: `CC-BY-4.0`).
 - **Schemas, test vectors and code samples**, when published: [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) (SPDX: `Apache-2.0`).
@@ -61,4 +61,4 @@ Open an issue at https://github.com/Aether-Technology-Services/drp-spec (the rep
 
 ## About the author
 
-DRP and its reference implementation, MAMA Desk, are written by **Badrinath Ramamoorthy** ([github.com/revali-2019](https://github.com/revali-2019)), editor of this specification. He is available for consulting on multi-agent systems through Rbee Consulting LLC.
+DRP and its reference implementation, MAMA Desk, are written by **Badrinath Ramamoorthy** ([github.com/revali-2019](https://github.com/revali-2019)), editor of this specification. He is available for consulting on multi-agent systems through Aether Technology Services.

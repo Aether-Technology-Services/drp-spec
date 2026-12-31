@@ -3,9 +3,9 @@
 
 **Tag:** `0.1-draft` · **Date:** 2026-12-31 · **Status:** Working Draft, not yet reviewed
 
-**Editor:** Badrinath Ramamoorthy (GitHub [@revali-2019](https://github.com/revali-2019)), Rbee Consulting LLC
+**Editor:** Badrinath Ramamoorthy (GitHub [@revali-2019](https://github.com/revali-2019)), Aether Technology Services
 
-© 2026 Rbee Consulting LLC. The text of this specification is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [README.md](README.md) for the full notice.
+© 2026 Aether Technology Services. The text of this specification is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [README.md](README.md) for the full notice.
 
 Section numbers are shared across the DRP 0.1 files: Sections 8, 11, 12 and 13 are in [drp-0.1-extensions.md](drp-0.1-extensions.md); every other section is in [drp-0.1-core.md](drp-0.1-core.md); the appendices are separate files.
 

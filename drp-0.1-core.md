@@ -3,9 +3,9 @@
 
 **Tag:** `0.1-draft` · **Date:** 2026-12-31 · **Status:** Working Draft, not yet reviewed
 
-**Editor:** Badrinath Ramamoorthy (GitHub [@revali-2019](https://github.com/revali-2019)), Rbee Consulting LLC
+**Editor:** Badrinath Ramamoorthy (GitHub [@revali-2019](https://github.com/revali-2019)), Aether Technology Services
 
-© 2026 Rbee Consulting LLC. The text of this specification is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [README.md](README.md) for the full notice.
+© 2026 Aether Technology Services. The text of this specification is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [README.md](README.md) for the full notice.
 
 Section numbers are shared across the DRP 0.1 files: Sections 8, 11, 12 and 13 are in [drp-0.1-extensions.md](drp-0.1-extensions.md); every other section is in [drp-0.1-core.md](drp-0.1-core.md); the appendices are separate files.
 
@@ -19,7 +19,7 @@ A desk is a place where one person supervises a team of software agents. The age
 
 This is the first publication of DRP 0.1, a **Working Draft** published for public comment. It has not been reviewed yet. It may be updated, replaced or made obsolete at any time, and it is inappropriate to cite it as other than work in progress.
 
-DRP describes the protocol as it is meant to work, whether or not an implementation does so yet. The reference implementation is MAMA Desk (Multi-Agent Moderation Assembly Desk), which is closed source. Implementing this specification does not require MAMA Desk or any licence beyond those in [README.md](README.md). Where an implementation choice helps a reader, informative notes are collected in [implementation-notes.md](implementation-notes.md).
+DRP describes the protocol as it is meant to work, whether or not an implementation does so yet. The reference implementation is MAMA Desk (Multi-Agent Moderation Assembly Desk). MAMA Desk is not open source at this time; it may be released later. Implementing this specification does not require MAMA Desk or any licence beyond those in [README.md](README.md). Where an implementation choice helps a reader, informative notes are collected in [implementation-notes.md](implementation-notes.md).
 
 The parts of DRP 0.1 are at different stages:
 
